@@ -25,8 +25,8 @@ https://jaredferriols.github.io/Ferriols_AddressBook/index.html
 ![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/WorkingInstance32.png)
 
 ## Work Instance 4: Find entries using input from the user
-![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/WorkingInstance41.png
-![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/WorkingInstance42.png
+![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/WorkingInstance41.png)
+![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/WorkingInstance42.png)
 
 # Commit History
 ![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/Commits.png)
