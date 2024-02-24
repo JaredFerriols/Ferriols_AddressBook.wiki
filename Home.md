@@ -29,7 +29,7 @@ https://jaredferriols.github.io/Ferriols_AddressBook/index.html
 ![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/WorkingInstance42.png)
 
 # Commit History
-![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/Commits.png)
+<img src="https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/Commits.png" width=75% height=75%>
 
 # Commit History
 ![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/CodeTree.png)
