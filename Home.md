@@ -36,7 +36,7 @@ https://drive.google.com/drive/folders/1Cv3DfOu6tkLhyds1yWn-VWmkf86TxqSa
 # Commit History
 <img src="https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/Commits.png" width="3000" height="500">
 
-# Commit History
+# Code Tree
 ![](https://github.com/JaredFerriols/Ferriols_AddressBook/blob/main/CodeTree.png)
 # Demonstrate Project
 https://youtu.be/s4LhyYu8UXA
